@@ -6,6 +6,8 @@ Luau runtime with a Lua 5.1 compatibility layer (97% sUNC), a library of more th
 
 **Website:** [lynxexecutor.app](https://lynxexecutor.app/)
 
+**Summary page:** [casandralikely28.github.io/lynx](https://casandralikely28.github.io/lynx/)
+
 ## Contents
 
 - **Luau runtime** - a Luau environment with a Lua 5.1 compatibility layer and 97% sUNC compatibility, so
